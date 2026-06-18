@@ -234,6 +234,9 @@
   .mx-auto {
     margin-inline: auto;
   }
+  .mt-\[-18px\] {
+    margin-top: -18px;
+  }
   .mt-\[45px\] {
     margin-top: 45px;
   }
@@ -245,6 +248,12 @@
   }
   .mb-\[9px\] {
     margin-bottom: 9px;
+  }
+  .mb-\[14px\] {
+    margin-bottom: 14px;
+  }
+  .mb-\[22px\] {
+    margin-bottom: 22px;
   }
   .mb-\[24px\] {
     margin-bottom: 24px;
@@ -266,6 +275,9 @@
   }
   .flex {
     display: flex;
+  }
+  .grid {
+    display: grid;
   }
   .hidden {
     display: none;
@@ -317,6 +329,12 @@
   }
   .w-\[38\%\] {
     width: 38%;
+  }
+  .w-\[44px\] {
+    width: 44px;
+  }
+  .w-\[45\%\] {
+    width: 45%;
   }
   .w-\[48\%\] {
     width: 48%;
@@ -375,11 +393,20 @@
   .resize {
     resize: both;
   }
+  .grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .flex-col {
+    flex-direction: column;
+  }
   .flex-wrap {
     flex-wrap: wrap;
   }
   .items-center {
     align-items: center;
+  }
+  .items-start {
+    align-items: flex-start;
   }
   .justify-between {
     justify-content: space-between;
@@ -393,8 +420,14 @@
   .gap-\[12px\] {
     gap: 12px;
   }
+  .gap-\[13px\] {
+    gap: 13px;
+  }
   .gap-\[14px\] {
     gap: 14px;
+  }
+  .gap-\[15px\] {
+    gap: 15px;
   }
   .gap-\[23px\] {
     gap: 23px;
@@ -407,6 +440,9 @@
   }
   .gap-\[60px\] {
     gap: 60px;
+  }
+  .gap-\[70px\] {
+    gap: 70px;
   }
   .space-y-\[11px\] {
     :where(& > :not(:last-child)) {
@@ -450,6 +486,9 @@
   .border-\[\#2563EB\] {
     border-color: #2563EB;
   }
+  .bg-\[\#0F172A\] {
+    background-color: #0F172A;
+  }
   .bg-\[\#DBEAFE\] {
     background-color: #DBEAFE;
   }
@@ -479,6 +518,9 @@
   }
   .py-\[4px\] {
     padding-block: 4px;
+  }
+  .py-\[48px\] {
+    padding-block: 48px;
   }
   .py-\[70px\] {
     padding-block: 70px;
@@ -529,11 +571,20 @@
   .text-\[28px\] {
     font-size: 28px;
   }
+  .text-\[32px\] {
+    font-size: 32px;
+  }
+  .text-\[37px\] {
+    font-size: 37px;
+  }
   .text-\[38px\] {
     font-size: 38px;
   }
   .text-\[40px\] {
     font-size: 40px;
+  }
+  .text-\[42px\] {
+    font-size: 42px;
   }
   .text-\[63px\] {
     font-size: 63px;
@@ -549,6 +600,10 @@
   .leading-\[1\.03\] {
     --tw-leading: 1.03;
     line-height: 1.03;
+  }
+  .leading-\[1\.12\] {
+    --tw-leading: 1.12;
+    line-height: 1.12;
   }
   .leading-\[1\.15\] {
     --tw-leading: 1.15;
@@ -611,6 +666,12 @@
   }
   .text-\[\#475569\] {
     color: #475569;
+  }
+  .text-\[\#FACC15\] {
+    color: #FACC15;
+  }
+  .text-\[\#FB923C\] {
+    color: #FB923C;
   }
   .text-white {
     color: var(--color-white);
@@ -712,6 +773,11 @@
       left: 85px;
     }
   }
+  .max-\[510px\]\:mt-\[-8px\] {
+    @media (width < 510px) {
+      margin-top: -8px;
+    }
+  }
   .max-\[510px\]\:mt-\[25px\] {
     @media (width < 510px) {
       margin-top: 25px;
@@ -735,6 +801,11 @@
   .max-\[510px\]\:mb-\[38px\] {
     @media (width < 510px) {
       margin-bottom: 38px;
+    }
+  }
+  .max-\[510px\]\:ml-\[-10px\] {
+    @media (width < 510px) {
+      margin-left: -10px;
     }
   }
   .max-\[510px\]\:block {
@@ -777,6 +848,11 @@
       height: auto;
     }
   }
+  .max-\[510px\]\:w-\[34px\] {
+    @media (width < 510px) {
+      width: 34px;
+    }
+  }
   .max-\[510px\]\:w-\[65px\] {
     @media (width < 510px) {
       width: 65px;
@@ -785,6 +861,11 @@
   .max-\[510px\]\:w-\[90\%\] {
     @media (width < 510px) {
       width: 90%;
+    }
+  }
+  .max-\[510px\]\:w-\[105\%\] {
+    @media (width < 510px) {
+      width: 105%;
     }
   }
   .max-\[510px\]\:w-\[112px\] {
@@ -853,6 +934,11 @@
       align-items: flex-start;
     }
   }
+  .max-\[510px\]\:gap-\[10px\] {
+    @media (width < 510px) {
+      gap: 10px;
+    }
+  }
   .max-\[510px\]\:gap-\[14px\] {
     @media (width < 510px) {
       gap: 14px;
@@ -876,6 +962,11 @@
   .max-\[510px\]\:gap-\[40px\] {
     @media (width < 510px) {
       gap: 40px;
+    }
+  }
+  .max-\[510px\]\:py-\[35px\] {
+    @media (width < 510px) {
+      padding-block: 35px;
     }
   }
   .max-\[510px\]\:py-\[45px\] {
@@ -913,6 +1004,11 @@
       font-size: 32px;
     }
   }
+  .max-\[510px\]\:text-\[38px\] {
+    @media (width < 510px) {
+      font-size: 38px;
+    }
+  }
   .max-\[510px\]\:text-\[43px\] {
     @media (width < 510px) {
       font-size: 43px;
@@ -928,6 +1024,12 @@
     @media (width < 510px) {
       --tw-leading: 23px;
       line-height: 23px;
+    }
+  }
+  .max-\[510px\]\:leading-\[24px\] {
+    @media (width < 510px) {
+      --tw-leading: 24px;
+      line-height: 24px;
     }
   }
   .max-\[510px\]\:tracking-\[-1px\] {
